@@ -1,0 +1,164 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* src/styles.css */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 850px;
+  text-align: center;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  color: #333;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.btn-edit {
+  background: #ffb703;
+  margin: 10px;
+  padding: 10px 15px;
+}
+
+.btn-delete {
+  background: #e63946;
+  margin: 10px;
+  padding: 10px 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding-top: 50px;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+/* Overlay - dark transparent background */
+.modal-overlay {
+  position: fixed;              /* Fix on screen (not scroll with page) */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black */
+  display: flex;                /* flexbox for center alignment */
+  justify-content: center;      /* center horizontally */
+  align-items: center;          /* center vertically */
+  z-index: 9999;                /* above everything */
+}
+
+/* Popup box */
+.modal-content {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  text-align: left;
+  width: 400px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  animation: popup-appear 0.3s ease;
+}
+
+/* Animation for smooth open effect */
+@keyframes popup-appear {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Close button */
+.btn-close {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  display: block;
+  margin: 20px auto 0 auto;
+  transition: 0.3s;
+}
+
+.btn-close:hover {
+  background: darkred;
+}
+
+/* Heading and text styling */
+.modal-content h2 {
+  text-align: center;
+  color: darkblue;
+  margin-bottom: 20px;
+}
+
+.modal-content p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.btn{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-size: 20px;
+}
+.btn-view{
+  margin: auto;
+}
+.btn-edit{
+  padding: 10px 20px;
+}
+.btn-delete{
+  padding: 10px 20px;
+}
